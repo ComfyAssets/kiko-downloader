@@ -1,0 +1,80 @@
+{
+  "id": "bad38693-2f2f-499d-908a-3fabc5e50ef4",
+  "revision": 0,
+  "last_node_id": 2,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "KikoModelDownloader",
+      "pos": [
+        455.8768430752238,
+        -234.71252198922394
+      ],
+      "size": [
+        599.0101546315123,
+        154.77921776878281
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "aux_id": "vitosans/kiko-downloader",
+        "ver": "9c87789aba4c0f8b4c34e6d2e457955d69e56f88",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "Node name for S&R": "KikoModelDownloader"
+      },
+      "widgets_values": [
+        "https://civitai.com/models/139562?modelVersionId=798204",
+        "models/checkpoints",
+        "realvisxlV50_v50LightningBakedvae.safetensors",
+        "",
+        false
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    }
+  ],
+  "links": [],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Simple",
+      "bounding": [
+        418.5745123336282,
+        -345.416627196657,
+        705.5803044846359,
+        331.5920813807039
+      ],
+      "color": "#444",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "workflowRendererVersion": "LG",
+    "ds": {
+      "scale": 1.553522046476897,
+      "offset": [
+        -25.55110028598441,
+        535.4567460585135
+      ]
+    },
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "frontendVersion": "1.32.9",
+    "VHS_latentpreview": true,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
