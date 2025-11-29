@@ -1,0 +1,3 @@
+# No external dependencies required
+# Uses only Python standard library (urllib, json, os, sys, time, pathlib)
+# ComfyUI integration is optional and handled gracefully
